@@ -1,0 +1,16 @@
+{
+	"name": "ssdf1234",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "ukwest",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "768a64cc-9f6b-4701-a6dc-0acfb2ce100c",
+		"tenantId": "b3700f50-c434-4376-8d2c-c9ff73f3b51a"
+	}
+}
